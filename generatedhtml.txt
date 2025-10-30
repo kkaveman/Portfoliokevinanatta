@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StellarCoder | Informatics Engineer & Astrophotographer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: {
+                            500: '#a8a29e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #a8a29e, #ffffff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .typewriter h1 {
+            overflow: hidden;
+            border-right: .15em solid #a8a29e;
+            white-space: nowrap;
+            margin: 0 auto;
+            letter-spacing: .15em;
+            animation: typing 3.5s steps(40, end), blink-caret .75s step-end infinite;
+        }
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: #a8a29e; }
+        }
+    </style>
+</head>
+<body class="bg-black text-stone-300 font-sans antialiased">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black bg-opacity-90 backdrop-blur-sm border-b border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold gradient-text">StellarCoder</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-stone-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-300">Home</a>
+                    <a href="#about" class="text-stone-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-300">About</a>
+                    <a href="#projects" class="text-stone-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-300">Projects</a>
+                    <a href="#gallery" class="text-stone-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-300">Gallery</a>
+                    <a href="#gears" class="text-stone-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-300">Gears</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="https://linkedin.com" target="_blank" class="text-stone-300 hover:text-white transition duration-300">
+                        <i data-feather="linkedin"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" class="text-stone-300 hover:text-white transition duration-300">
+                        <i data-feather="instagram"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="text-stone-300 hover:text-white transition duration-300">
+                        <i data-feather="github"></i>
+                    </a>
+                    <button class="md:hidden text-stone-300 hover:text-white focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="parallax min-h-screen flex items-center justify-center" style="background-image: url('http://static.photos/black/1200x630/42');">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 text-center">
+            <div class="typewriter mb-8">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4 gradient-text">Informatics Engineer by Day</h1>
+            </div>
+            <div class="typewriter">
+                <h1 class="text-4xl md:text-6xl font-bold gradient-text">Astrophotographer by Night</h1>
+            </div>
+            <p class="mt-8 text-xl md:text-2xl text-stone-300 max-w-3xl mx-auto">Bridging the cosmos and code through computational astronomy and deep space imaging</p>
+            <div class="mt-12 flex justify-center space-x-6">
+                <a href="#projects" class="px-8 py-3 border border-stone-500 text-stone-300 font-medium rounded-md hover:bg-stone-900 transition duration-300">View Projects</a>
+                <a href="#gallery" class="px-8 py-3 bg-stone-700 text-white font-medium rounded-md hover:bg-stone-600 transition duration-300">Astro Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold gradient-text">About Me</h2>
+                <div class="w-24 h-1 bg-stone-500 mx-auto mt-4"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <img src="http://static.photos/technology/640x360/1" alt="Profile" class="rounded-lg shadow-xl w-full h-auto">
+                    <div class="absolute -inset-2 border-2 border-stone-500 rounded-lg -z-10"></div>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Informatics Engineer & Space Enthusiast</h3>
+                    <p class="text-stone-300 mb-6">I'm a passionate Informatics Engineering professional with a deep fascination for the cosmos. By day, I architect digital solutions and complex algorithms. By night, I chase photons from distant galaxies.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i data-feather="code" class="text-stone-500"></i>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-stone-300">Specialized in machine learning applications for astronomical data processing</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i data-feather="camera" class="text-stone-500"></i>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-stone-300">Capturing deep-space objects through advanced astrophotography techniques</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i data-feather="cpu" class="text-stone-500"></i>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-stone-300">Developing computational tools for astronomical image processing and analysis</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <a href="#" class="inline-flex items-center text-stone-500 hover:text-white transition duration-300">
+                            Download CV <i data-feather="download" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-stone-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold gradient-text">Technical Projects</h2>
+                <div class="w-24 h-1 bg-stone-500 mx-auto mt-4"></div>
+                <p class="mt-4 text-stone-400 max-w-3xl mx-auto">Where my engineering skills meet my passion for astronomy</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-black rounded-lg overflow-hidden shadow-lg border border-stone-800 hover:border-stone-500 transition duration-300">
+                    <img src="http://static.photos/technology/640x360/2" alt="AstroStack" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">AstroStack</h3>
+                        <p class="text-stone-400 mb-4">AI-powered astronomical image stacking software with advanced noise reduction algorithms</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-stone-800 text-stone-300 text-xs rounded">Python</span>
+                            <span class="px-2 py-1 bg-stone-800 text-stone-300 text-xs rounded">TensorFlow</span>
+                            <span class="px-2 py-1 bg-stone-800 text-stone-300 text-xs rounded">OpenCV</span>
+                        </div>
+                        <a href="#" class="inline-flex items-center text-stone-500 hover:text-white transition duration-300">
+                            View Project <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="bg-black rounded-lg overflow-hidden shadow-lg border border-stone-800 hover:border-stone-500 transition duration-300">
+                    <img src="http://static.photos/technology/640x360/3" alt="CosmoDB" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">CosmoDB</h3>
+                        <p class="text-stone-400 mb-4">Distributed database for astronomical object classification and metadata</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-stone-800 text-stone-300 text-xs rounded">MongoDB</span>
+                            <span class="px-2 py-1 bg-stone-800 text-stone-300 text-xs rounded">Node.js</span>
+                            <span class="px-2 py-1 bg-stone-800 text-stone-300 text-xs rounded">GraphQL</span>
+                        </div>
+                        <a href="#" class="inline-flex items-center text-stone-500 hover:text-white transition duration-300">
+                            View Project <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="bg-black rounded-lg overflow-hidden shadow-lg border border-stone-800 hover:border-stone-500 transition duration-300">
+                    <img src="http://static.photos/technology/640x360/4" alt="StarTracker" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">StarTracker</h3>
+                        <p class="text-stone-400 mb-4">Mobile app for celestial object tracking with augmented reality overlay</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-stone-800 text-stone-300 text-xs rounded">Flutter</span>
+                            <span class="px-2 py-1 bg-stone-800 text-stone-300 text-xs rounded">ARKit</span>
+                            <span class="px-2 py-1 bg-stone-800 text-stone-300 text-xs rounded">Firebase</span>
+                        </div>
+                        <a href="#" class="inline-flex items-center text-stone-500 hover:text-white transition duration-300">
+                            View Project <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="#" class="px-6 py-3 border border-stone-500 text-stone-300 font-medium rounded-md hover:bg-black transition duration-300 inline-flex items-center">
+                    View All Projects <i data-feather="chevron-right" class="ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold gradient-text">Astrophotography Gallery</h2>
+                <div class="w-24 h-1 bg-stone-500 mx-auto mt-4"></div>
+                <p class="mt-4 text-stone-400 max-w-3xl mx-auto">Capturing the beauty of the cosmos one exposure at a time</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Image 1 -->
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="http://static.photos/black/640x360/10" alt="Orion Nebula" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="text-center p-4">
+                            <h3 class="text-xl font-bold text-white">Orion Nebula</h3>
+                            <p class="text-stone-300 mt-2">30x120s exposures</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Image 2 -->
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="http://static.photos/black/640x360/11" alt="Andromeda Galaxy" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="text-center p-4">
+                            <h3 class="text-xl font-bold text-white">Andromeda Galaxy</h3>
+                            <p class="text-stone-300 mt-2">40x180s exposures</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Image 3 -->
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="http://static.photos/black/640x360/12" alt="Milky Way Core" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="text-center p-4">
+                            <h3 class="text-xl font-bold text-white">Milky Way Core</h3>
+                            <p class="text-stone-300 mt-2">Panorama of 15x30s exposures</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Image 4 -->
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="http://static.photos/black/640x360/13" alt="Horsehead Nebula" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="text-center p-4">
+                            <h3 class="text-xl font-bold text-white">Horsehead Nebula</h3>
+                            <p class="text-stone-300 mt-2">Narrowband HA-OIII composite</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Image 5 -->
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="http://static.photos/black/640x360/14" alt="Jupiter" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="text-center p-4">
+                            <h3 class="text-xl font-bold text-white">Jupiter</h3>
+                            <p class="text-stone-300 mt-2">Lucky imaging of 2000 frames</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Image 6 -->
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="http://static.photos/black/640x360/15" alt="North America Nebula" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="text-center p-4">
+                            <h3 class="text-xl font-bold text-white">North America Nebula</h3>
+                            <p class="text-stone-300 mt-2">HA-RGB composite</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="#" class="px-6 py-3 border border-stone-500 text-stone-300 font-medium rounded-md hover:bg-stone-900 transition duration-300 inline-flex items-center">
+                    View Full Gallery <i data-feather="chevron-right" class="ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gears Section -->
+    <section id="gears" class="py-20 bg-stone-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold gradient-text">My Astrophotography Gear</h2>
+                <div class="w-24 h-1 bg-stone-500 mx-auto mt-4"></div>
+                <p class="mt-4 text-stone-400 max-w-3xl mx-auto">The tools I use to capture photons from across the universe</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Telescope -->
+                <div class="bg-black p-6 rounded-lg border border-stone-800 hover:border-stone-500 transition duration-300">
+                    <div class="text-stone-500 mb-4">
+                        <i data-feather="eye" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Telescope</h3>
+                    <p class="text-stone-400">William Optics RedCat 51 APO Refractor</p>
+                    <div class="mt-4 pt-4 border-t border-stone-800">
+                        <span class="text-sm text-stone-500">Aperture: 51mm</span><br>
+                        <span class="text-sm text-stone-500">Focal Length: 250mm</span>
+                    </div>
+                </div>
+                <!-- Camera -->
+                <div class="bg-black p-6 rounded-lg border border-stone-800 hover:border-stone-500 transition duration-300">
+                    <div class="text-stone-500 mb-4">
+                        <i data-feather="camera" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Camera</h3>
+                    <p class="text-stone-400">ZWO ASI294MC Pro Cooled CMOS</p>
+                    <div class="mt-4 pt-4 border-t border-stone-800">
+                        <span class="text-sm text-stone-500">Sensor: 4/3" CMOS</span><br>
+                        <span class="text-sm text-stone-500">Cooling: -45°C below ambient</span>
+                    </div>
+                </div>
+                <!-- Mount -->
+                <div class="bg-black p-6 rounded-lg border border-stone-800 hover:border-stone-500 transition duration-300">
+                    <div class="text-stone-500 mb-4">
+                        <i data-feather="compass" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Mount</h3>
+                    <p class="text-stone-400">Sky-Watcher HEQ5 Pro</p>
+                    <div class="mt-4 pt-4 border-t border-stone-800">
+                        <span class="text-sm text-stone-500">Payload: 13.6kg</span><br>
+                        <span class="text-sm text-stone-500">Tracking: 0.5arcsec RMS</span>
+                    </div>
+                </div>
+                <!-- Accessories -->
+                <div class="bg-black p-6 rounded-lg border border-stone-800 hover:border-stone-500 transition duration-300">
+                    <div class="text-stone-500 mb-4">
+                        <i data-feather="tool" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Accessories</h3>
+                    <p class="text-stone-400">Various filters, guiders & adapters</p>
+                    <div class="mt-4 pt-4 border-t border-stone-800">
+                        <span class="text-sm text-stone-500">Narrowband: HA, OIII, SII</span><br>
+                        <span class="text-sm text-stone-500">Guiding: ASI120MM Mini</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="py-20 bg-black border-t border-b border-stone-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold gradient-text mb-6">Want to collaborate on an astronomical project?</h2>
+            <p class="text-xl text-stone-400 mb-8">I'm always interested in discussing space, technology, or potential collaborations</p>
+            <a href="mailto:contact@stellarcoder.com" class="px-8 py-4 bg-stone-700 text-white font-medium rounded-md hover:bg-stone-600 transition duration-300 inline-flex items-center">
+                <i data-feather="mail" class="mr-3"></i> Send me a message
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <span class="text-xl font-bold gradient-text">StellarCoder</span>
+                    <p class="mt-2 text-stone-500">Bridging the gap between technology and the cosmos</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="https://linkedin.com" target="_blank" class="text-stone-500 hover:text-white transition duration-300">
+                        <i data-feather="linkedin"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" class="text-stone-500 hover:text-white transition duration-300">
+                        <i data-feather="instagram"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="text-stone-500 hover:text-white transition duration-300">
+                        <i data-feather="github"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" class="text-stone-500 hover:text-white transition duration-300">
+                        <i data-feather="twitter"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-stone-800 text-center text-stone-600 text-sm">
+                <p>© 2023 StellarCoder. All rights reserved. Made with <i data-feather="heart" class="inline w-4 h-4 text-red-500"></i> somewhere in the Milky Way</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
